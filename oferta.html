@@ -50,10 +50,11 @@
 #lp .foto.so-livro{align-self:center;min-height:520px;align-items:center}
 #lp .foto.so-livro .b3d{position:relative;left:0;bottom:0;width:66%;max-width:360px}
 /* livro em 3D */
-#lp .b3d{position:relative;transform:perspective(1100px) rotateY(-16deg) rotateZ(-2deg);border-radius:2px 6px 6px 2px;box-shadow:7px 7px 0 -2px #ece7dc,8px 8px 0 -1px #cfc8b8,22px 30px 50px rgba(0,0,0,.6)}
+#lp .b3d{position:relative;transform:perspective(1400px) rotateY(-18deg) rotateZ(-2deg);border-radius:3px 7px 7px 3px;box-shadow:6px 6px 0 -2px #ece7dc,8px 8px 0 -1px #cfc8b8,9px 9px 0 -1px #e8e2d4,11px 11px 0 0 #bdb5a3,26px 36px 60px rgba(0,0,0,.7);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+#lp .b3d:hover{transform:perspective(1400px) rotateY(-8deg) rotateZ(-1deg) translateY(-6px)}
 #lp .b3d img{width:100%;border-radius:2px 5px 5px 2px}
 #lp .b3d:before{content:"";position:absolute;inset:0 auto 0 0;width:8%;background:linear-gradient(90deg,rgba(255,255,255,.22),rgba(0,0,0,.38) 45%,rgba(255,255,255,.10) 70%,transparent);z-index:2;border-radius:2px 0 0 2px}
-#lp .b3d:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.14),transparent 38%);border-radius:inherit;z-index:2}
+#lp .b3d:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.16),transparent 38%);border-radius:inherit;z-index:2}
 /* faixa que corre */
 #lp .tick{background:var(--y);color:#0a0a0b;transform:rotate(-1.4deg);margin:-6px -30px 0;padding:13px 0;overflow:hidden;position:relative;z-index:3;box-shadow:0 10px 30px rgba(0,0,0,.4)}
 #lp .tick div{display:flex;width:max-content;animation:tick 32s linear infinite}
