@@ -47,6 +47,8 @@
 #lp .foto:before{content:"";position:absolute;left:50%;top:44%;width:120%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,170,20,.55) 0,rgba(255,130,0,.2) 32%,rgba(255,110,0,.05) 52%,transparent 68%);z-index:0}
 #lp .foto .pessoa{position:relative;z-index:1;width:100%;max-width:470px;-webkit-mask-image:linear-gradient(#000 78%,transparent 99%);mask-image:linear-gradient(#000 78%,transparent 99%)}
 #lp .foto .b3d{position:absolute;z-index:2;left:-4%;bottom:34px;width:39%;max-width:200px}
+#lp .foto.so-livro{align-self:center;min-height:520px;align-items:center}
+#lp .foto.so-livro .b3d{position:relative;left:0;bottom:0;width:66%;max-width:360px}
 /* livro em 3D */
 #lp .b3d{position:relative;transform:perspective(1100px) rotateY(-16deg) rotateZ(-2deg);border-radius:2px 6px 6px 2px;box-shadow:7px 7px 0 -2px #ece7dc,8px 8px 0 -1px #cfc8b8,22px 30px 50px rgba(0,0,0,.6)}
 #lp .b3d img{width:100%;border-radius:2px 5px 5px 2px}
@@ -158,6 +160,15 @@
 #lp footer .linha{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px;flex-wrap:wrap}
 #lp footer .quem b{color:#fff}
 #lp footer .seguir{border:1px solid #3a3a40;border-radius:999px;padding:12px 20px;font-weight:800;color:#fff;text-decoration:none;font-size:15px}
+#lp .curso{display:grid;grid-template-columns:1.05fr 1fr;gap:38px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:30px;position:relative;overflow:hidden}
+#lp .curso:before{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;background:radial-gradient(circle,rgba(255,170,20,.16),transparent 65%)}
+#lp .curso img{width:100%;border-radius:16px;border:1px solid #2c2c30;display:block;position:relative}
+#lp .curso h2{margin-bottom:14px}
+#lp .curso p{color:#cfccc4;position:relative}
+#lp .curso .vals{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+#lp .curso .vals span{border:1px solid #3a3a40;border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:700;color:#e9e7e1}
+#lp .curso .pc{font-size:15px;color:var(--mut);margin-top:12px}
+#lp .curso .pc b{color:#fff}
 @media (max-width:900px){
  #lp .hero .grid,#lp .oferta,#lp .autor{grid-template-columns:1fr}
  #lp .hero .grid{padding-top:30px;gap:0}
@@ -165,6 +176,8 @@
  #lp .foto{min-height:0;max-width:440px;width:100%;margin:0 auto}
  #lp .foto .pessoa{max-width:360px}
  #lp .foto .b3d{width:34%;left:0;bottom:24px}
+ #lp .foto.so-livro{min-height:0;padding:20px 0 10px}
+ #lp .foto.so-livro .b3d{width:62%;max-width:260px}
  #lp .cards,#lp .partes,#lp .partes.p3,#lp .livros{grid-template-columns:1fr}
  #lp .prova{grid-template-columns:1fr 1fr}
  #lp .prova div{border-left:0;padding-left:0}
@@ -178,6 +191,7 @@
  #lp .pill{font-size:12px;padding:8px 13px}
  #lp .garantia{flex-direction:column;align-items:flex-start;padding:24px}
  #lp .retrato{max-width:420px}
+ #lp .curso{grid-template-columns:1fr;padding:22px;gap:22px}
 }
 </style>
 </head>
@@ -191,7 +205,7 @@
    <li>A linha editorial do mandato e roteiros de vídeo prontos</li>
    <li>A rotina do gabinete pequeno, com o modelo de relatório mensal</li>
    <li>O ciclo de 4 anos até 2028, com as datas</li></ul>
-  <div style="margin-top:22px"><div class="preco"><div class="por"><small>R$</small>37</div><div class="de">61 páginas em PDF<br>1 clique, sem digitar o cartão de novo</div></div></div>
+  <div style="margin-top:22px"><div class="preco"><div class="por"><small>R$</small>37</div><div class="de">60 páginas em PDF<br>1 clique, sem digitar o cartão de novo</div></div></div>
   <!-- HOTMART - Sales Funnel Widget: a Hotmart chega aqui com os dados da compra na URL e mostra o botão de 1 clique -->
   <div id="hotmart-sales-funnel" style="margin-top:20px;min-height:10px"></div>
   <script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
