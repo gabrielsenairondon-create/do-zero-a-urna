@@ -5,96 +5,199 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Do Zero à Urna · Manual de marketing político para pré-candidatos 2028</title>
 <meta name="description" content="O manual completo de marketing político para quem quer ser vereador ou prefeito em 2028: o que fazer, o que nunca fazer e quando fazer, da decisão de concorrer até o dia da eleição.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..800&family=Archivo:wdth,wght@75..100,700..900&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
-<style>body{margin:0;background:#0f1d3a}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#0a0a0b}
 #lp,#lp *{box-sizing:border-box;margin:0;padding:0}
-#lp{--navy:#0f1d3a;--navy2:#162a52;--y:#ffc400;--red:#d6332a;--card:#14254a;--line:#263d6b;--mut:#a9b6d3;--txt:#e7ecf7;
- font-family:Inter,system-ui,sans-serif;background:var(--navy);color:#fff;line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;text-align:left}
+#lp{--bg:#0a0a0b;--bg2:#131315;--bg3:#1b1b1e;--line:#27272b;--y:#ffc21a;--y2:#e8a300;--papel:#f2efe8;--papel2:#e6e1d6;--tinta:#161618;--mut:#9b988f;--txt:#e9e7e1;
+ font-family:"Inter Tight",system-ui,sans-serif;font-weight:500;background:var(--bg);color:#fff;line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;text-align:left;overflow-x:hidden}
 #lp a{color:inherit}
 #lp img{max-width:100%;display:block}
-#lp .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+#lp .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 #lp .Y{color:var(--y)}
-#lp .eyebrow{font-family:Archivo,Inter,sans-serif;font-stretch:80%;font-weight:800;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--y)}
-#lp h1,#lp h2,#lp h3{font-family:Fraunces,Georgia,serif;font-weight:650;letter-spacing:-.01em;line-height:1.05;color:#fff}
-#lp h1{font-size:clamp(44px,7.4vw,82px);margin:16px 0 18px}
-#lp h1 em,#lp h2 em{color:var(--y);font-style:italic;font-weight:600}
-#lp h2{font-size:clamp(30px,4.6vw,46px);margin:10px 0 20px}
+#lp em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;color:var(--y);letter-spacing:0}
+#lp .eyebrow{font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--y)}
+#lp .pill{display:inline-block;background:var(--y);color:#0a0a0b;font-weight:800;font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;padding:9px 16px;border-radius:999px}
+#lp h1,#lp h2,#lp h3{font-family:"Inter Tight",sans-serif;font-weight:900;letter-spacing:-.035em;line-height:.98;color:#fff}
+#lp h1{font-size:clamp(50px,8vw,92px);margin:20px 0 22px}
+#lp h1 em,#lp h2 em{font-size:1.08em;line-height:.9}
+#lp h2{font-size:clamp(34px,5vw,56px);margin:12px 0 26px;letter-spacing:-.03em;line-height:1.02}
+#lp h3{font-size:23px;letter-spacing:-.02em;line-height:1.1}
 #lp p{margin:0}
-#lp .hero{padding:70px 0 54px;background:radial-gradient(ellipse 55% 55% at 85% 15%,rgba(255,196,0,.13),transparent 70%),linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px) 0 0/44px 44px}
-#lp .hero .grid{display:grid;grid-template-columns:1.2fr .9fr;gap:44px;align-items:center}
-#lp .lead{font-family:Fraunces,serif;font-size:21px;color:#d7def0;max-width:590px}
-#lp .capa{width:100%;max-width:360px;justify-self:center;border-radius:6px;box-shadow:0 34px 90px rgba(0,0,0,.55),0 0 0 1px #2b4170;transform:rotate(2deg)}
-#lp .btn{display:inline-block;background:var(--y);color:var(--navy);font-weight:800;text-decoration:none;padding:18px 30px;border-radius:10px;font-size:18px;margin-top:24px;box-shadow:0 10px 30px rgba(255,196,0,.22);text-align:center}
-#lp .btn:hover{filter:brightness(1.07)}
-#lp .mini{font-size:14px;color:var(--mut);margin-top:10px}
-#lp section{padding:64px 0;border-top:1px solid var(--line)}
+/* topo */
+#lp .topo{display:flex;justify-content:space-between;align-items:center;padding:22px 0 0}
+#lp .quem{display:flex;gap:12px;align-items:center;text-decoration:none}
+#lp .quem img{width:44px;height:44px;border-radius:50%;border:2px solid #2c2c30}
+#lp .quem b{display:block;font-size:16px;font-weight:800;line-height:1.15}
+#lp .quem span{display:block;font-size:13px;color:var(--mut)}
+#lp .seg{border:1px solid #34343a;border-radius:999px;padding:8px 15px;font-size:14px;color:var(--mut);background:#111113}
+#lp .seg b{color:#fff;font-weight:800}
+/* hero */
+#lp .hero{position:relative;padding:0 0 10px;background:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px) 0 0/48px 48px,var(--bg)}
+#lp .hero .grid{display:grid;grid-template-columns:1.08fr .92fr;gap:24px;align-items:end;padding-top:46px}
+#lp .hero .txt{padding-bottom:64px}
+#lp .lead{font-size:20px;line-height:1.5;color:var(--txt);max-width:560px}
+#lp .lead b{color:#fff;font-weight:800}
+#lp .btn{display:inline-flex;gap:10px;align-items:center;justify-content:center;background:var(--y);color:#0a0a0b;font-weight:800;text-decoration:none;padding:19px 32px;border-radius:999px;font-size:18px;margin-top:28px;box-shadow:0 14px 40px rgba(255,194,26,.28);text-align:center;transition:transform .15s,filter .15s}
+#lp .btn:hover{filter:brightness(1.06);transform:translateY(-2px)}
+#lp .btn:after{content:"→";font-weight:900}
+#lp .mini{font-size:14px;color:var(--mut);margin-top:14px}
+#lp .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+#lp .chips span{border:1px solid #34343a;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;color:#d8d6cf;background:#101012}
+#lp .foto{position:relative;align-self:end;min-height:560px;display:flex;justify-content:center;align-items:flex-end}
+#lp .foto:before{content:"";position:absolute;left:50%;top:44%;width:120%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,170,20,.55) 0,rgba(255,130,0,.2) 32%,rgba(255,110,0,.05) 52%,transparent 68%);z-index:0}
+#lp .foto .pessoa{position:relative;z-index:1;width:100%;max-width:470px;-webkit-mask-image:linear-gradient(#000 78%,transparent 99%);mask-image:linear-gradient(#000 78%,transparent 99%)}
+#lp .foto .b3d{position:absolute;z-index:2;left:-4%;bottom:34px;width:39%;max-width:200px}
+/* livro em 3D */
+#lp .b3d{position:relative;transform:perspective(1100px) rotateY(-16deg) rotateZ(-2deg);border-radius:2px 6px 6px 2px;box-shadow:7px 7px 0 -2px #ece7dc,8px 8px 0 -1px #cfc8b8,22px 30px 50px rgba(0,0,0,.6)}
+#lp .b3d img{width:100%;border-radius:2px 5px 5px 2px}
+#lp .b3d:before{content:"";position:absolute;inset:0 auto 0 0;width:8%;background:linear-gradient(90deg,rgba(255,255,255,.22),rgba(0,0,0,.38) 45%,rgba(255,255,255,.10) 70%,transparent);z-index:2;border-radius:2px 0 0 2px}
+#lp .b3d:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.14),transparent 38%);border-radius:inherit;z-index:2}
+/* faixa que corre */
+#lp .tick{background:var(--y);color:#0a0a0b;transform:rotate(-1.4deg);margin:-6px -30px 0;padding:13px 0;overflow:hidden;position:relative;z-index:3;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+#lp .tick div{display:flex;width:max-content;animation:tick 32s linear infinite}
+#lp .tick span{font-weight:900;font-size:19px;letter-spacing:-.01em;white-space:nowrap;padding:0 20px}
+#lp .tick i{font-style:normal;font-size:13px;opacity:.7}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* seções */
+#lp section{padding:84px 0}
+#lp section.escura{background:var(--bg)}
+#lp section.funda{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#lp section.claro{background:var(--papel);color:var(--tinta)}
+#lp .claro h2,#lp .claro h3{color:var(--tinta)}
+#lp .claro em{color:#c98a00}
+#lp .claro .eyebrow{color:#b07800}
 #lp .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-#lp .cards.c2{grid-template-columns:repeat(2,1fr)}
-#lp .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-#lp .card b{display:block;font-size:18px;margin-bottom:6px}
-#lp .card p{color:#c9d2e6;font-size:15.5px}
+#lp .card{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:28px;position:relative;overflow:hidden}
+#lp .card .num{font-family:"Instrument Serif",serif;font-style:italic;font-size:54px;line-height:1;color:var(--y);margin-bottom:12px}
+#lp .card b{display:block;font-size:21px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.2}
+#lp .card p{color:#bdbab2;font-size:16px}
 #lp .partes{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 #lp .partes.p3{grid-template-columns:repeat(3,1fr)}
-#lp .parte{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-#lp .parte .n{font-family:Archivo,sans-serif;font-stretch:80%;font-weight:800;font-size:12px;letter-spacing:.18em;color:var(--y)}
-#lp .parte h3{font-size:22px;margin:6px 0 10px}
+#lp .parte{background:#fff;border:1px solid var(--papel2);border-radius:22px;padding:26px;box-shadow:0 14px 34px rgba(40,30,10,.06)}
+#lp .parte .n{display:inline-block;font-weight:800;font-size:12px;letter-spacing:.12em;color:#8a5f00;background:#fff3cf;border-radius:999px;padding:6px 12px}
+#lp .parte h3{margin:14px 0 12px}
 #lp .parte ul{list-style:none}
-#lp .parte li{color:#d0d8ea;font-size:15px;padding:4px 0 4px 20px;position:relative}
-#lp .parte li:before{content:"→";position:absolute;left:0;color:var(--y)}
+#lp .parte li{color:#45433e;font-size:15.5px;padding:5px 0 5px 24px;position:relative}
+#lp .parte li:before{content:"✓";position:absolute;left:0;color:#d99800;font-weight:900}
 #lp .lista{list-style:none;columns:2;column-gap:30px}
-#lp .lista li{break-inside:avoid;color:#d7def0;padding:7px 0 7px 26px;position:relative}
-#lp .lista li:before{content:"✓";position:absolute;left:0;color:var(--y);font-weight:800}
-#lp .prova{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
-#lp .prova div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;text-align:center}
-#lp .prova b{display:block;font-family:Fraunces,serif;font-weight:700;font-size:36px;color:var(--y);line-height:1.1}
-#lp .prova span{font-size:13.5px;color:var(--mut)}
-#lp .autor{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center}
-#lp .autor img{width:100%;border-radius:16px;border:2px solid var(--y)}
-#lp .autor p{color:#d7def0;margin-bottom:14px}
-#lp .quote{font-family:Fraunces,serif;font-style:italic;font-size:26px;line-height:1.3;color:#fff;border-left:4px solid var(--y);padding-left:20px;margin:26px 0}
-#lp .oferta{background:linear-gradient(180deg,#152a55,#0f1d3a);border:1px solid #3b5590;border-radius:18px;padding:36px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
-#lp .preco{text-align:center}
-#lp .preco .de{color:var(--mut);font-size:15px}
-#lp .preco .por{font-family:Fraunces,serif;font-weight:800;font-size:76px;line-height:1;color:var(--y)}
-#lp .livros{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
-#lp .livro{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;grid-template-columns:78px 1fr;gap:14px;align-items:start;text-decoration:none}
-#lp .livro img{width:78px;border-radius:3px;box-shadow:0 8px 20px rgba(0,0,0,.4)}
-#lp .livro b{display:block;font-size:16px;line-height:1.25;margin-bottom:4px}
-#lp .livro span{display:block;color:#c9d2e6;font-size:14px;line-height:1.45}
-#lp .livro i{display:block;font-style:normal;color:var(--y);font-weight:800;font-size:14px;margin-top:6px}
-#lp .livro:hover{border-color:var(--y)}
-#lp .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
-#lp .faq summary{font-weight:700;cursor:pointer}
-#lp .faq details p{color:#c9d2e6;margin-top:8px;font-size:15.5px}
-#lp .garantia{display:flex;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-#lp .selo{flex:none;width:86px;height:86px;border-radius:50%;border:3px solid var(--y);display:grid;place-items:center;font-family:Fraunces,serif;font-weight:800;font-size:32px;color:var(--y);line-height:.9;text-align:center}
-#lp .selo small{display:block;font-size:12px;font-family:Inter;font-weight:800;letter-spacing:.08em}
+#lp .lista li{break-inside:avoid;padding:8px 0 8px 28px;position:relative}
+#lp .lista li:before{content:"✓";position:absolute;left:0;color:var(--y);font-weight:900}
+#lp .claro .lista li{color:#3d3b36}
+#lp .claro .lista li:before{color:#d99800}
+/* autor */
+#lp .autor{display:grid;grid-template-columns:.85fr 1.15fr;gap:46px;align-items:center}
+#lp .retrato{position:relative;background:radial-gradient(circle at 50% 42%,rgba(255,170,20,.5),rgba(255,120,0,.12) 40%,transparent 66%),var(--bg3);border:1px solid var(--line);border-radius:28px;overflow:hidden;display:flex;justify-content:center;align-items:flex-end;padding-top:30px}
+#lp .retrato img{width:88%;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+#lp .retrato .tag{position:absolute;left:18px;bottom:18px;z-index:2;background:rgba(10,10,11,.82);backdrop-filter:blur(6px);border:1px solid #333;border-radius:14px;padding:10px 14px;font-size:13.5px;color:#cfcdc6}
+#lp .retrato .tag b{display:block;color:#fff;font-size:16px}
+#lp .autor p{color:#cfccc4;margin-bottom:14px}
+#lp .quote{font-family:"Instrument Serif",serif;font-style:italic;font-size:30px;line-height:1.2;color:#fff;border-left:3px solid var(--y);padding-left:22px;margin:28px 0 0}
+#lp .prova{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;border-top:1px solid var(--line)}
+#lp .prova div{padding:26px 18px 0;border-left:1px solid var(--line)}
+#lp .prova div:first-child{border-left:0;padding-left:0}
+#lp .prova b{display:block;font-weight:900;letter-spacing:-.04em;font-size:50px;color:#fff;line-height:1}
+#lp .prova b i{font-style:normal;color:var(--y)}
+#lp .prova span{display:block;font-size:14px;color:var(--mut);margin-top:8px}
+/* oferta */
+#lp .oferta{position:relative;overflow:hidden;background:radial-gradient(ellipse 60% 80% at 85% 50%,rgba(255,170,20,.22),transparent 70%),var(--bg3);border:1px solid #34343a;border-radius:30px;padding:48px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+#lp .oferta .b3d{max-width:250px;margin:0 auto}
+#lp .preco{margin-top:22px;display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
+#lp .preco .por{font-weight:900;letter-spacing:-.05em;font-size:84px;line-height:.9;color:#fff}
+#lp .preco .por small{font-size:.32em;letter-spacing:0;color:var(--mut);margin-right:6px;vertical-align:.95em}
+#lp .preco .de{color:var(--mut);font-size:15px;padding-bottom:8px}
+#lp .ok{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font-size:14.5px;color:#cfccc4}
+#lp .ok span:before{content:"✓ ";color:var(--y);font-weight:900}
+/* outros livros */
+#lp .livros{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+#lp .livro{background:#fff;border:1px solid var(--papel2);border-radius:26px;padding:26px;display:flex;flex-direction:column;text-decoration:none;color:var(--tinta);box-shadow:0 16px 40px rgba(40,30,10,.07);transition:transform .2s,box-shadow .2s}
+#lp .livro:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(40,30,10,.13)}
+#lp .livro .cv{background:linear-gradient(160deg,#1a1a1d,#0c0c0d);border-radius:18px;padding:26px 0 22px;margin-bottom:18px;display:flex;justify-content:center}
+#lp .livro .b3d{width:46%}
+#lp .livro .t{display:inline-block;align-self:flex-start;font-weight:800;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#8a5f00;background:#fff3cf;border-radius:999px;padding:6px 12px;margin-bottom:12px}
+#lp .livro b{display:block;font-weight:900;font-size:25px;letter-spacing:-.03em;line-height:1.05;margin-bottom:10px}
+#lp .livro b em{color:#c98a00}
+#lp .livro span{display:block;color:#55524b;font-size:15.5px;line-height:1.5}
+#lp .livro small{display:block;color:#6d6a63;font-size:14px;margin-top:10px}
+#lp .livro small:before{content:"✓ ";color:#d99800;font-weight:900}
+#lp .livro .pr{margin-top:auto;padding-top:18px;border-top:1px dashed #ddd6c6;display:flex;justify-content:space-between;align-items:center;gap:10px}
+#lp .livro .pr strong{font-weight:900;font-size:30px;letter-spacing:-.04em}
+#lp .livro .pr strong small{display:inline;font-size:14px;letter-spacing:0;color:#6d6a63;margin:0 3px 0 0}
+#lp .livro .pr strong small:before{content:none}
+#lp .livro .pr i{font-style:normal;background:var(--tinta);color:#fff;font-weight:800;font-size:14.5px;border-radius:999px;padding:11px 18px}
+#lp .livro.quemsou{background:var(--bg3);border-color:#2c2c30;color:#fff;justify-content:center}
+#lp .livro.quemsou .av{width:120px;height:120px;border-radius:50%;border:3px solid var(--y);margin-bottom:20px}
+#lp .livro.quemsou b{font-size:32px;color:#fff}
+#lp .livro.quemsou b em{color:var(--y)}
+#lp .livro.quemsou span{color:#cfccc4}
+#lp .livro.quemsou .pr{border-top:1px solid #3a3a40;display:block}
+#lp .livro.quemsou .pr strong{font-size:46px;color:#fff}
+#lp .livro.quemsou .pr strong small{display:block;font-size:14px;font-weight:600;letter-spacing:0;color:var(--mut);margin:4px 0 0}
+/* faq, garantia, passos */
+#lp .faq details{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin-bottom:10px}
+#lp .faq summary{font-weight:800;font-size:17.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+#lp .faq summary::-webkit-details-marker{display:none}
+#lp .faq summary:after{content:"+";color:var(--y);font-size:24px;line-height:1;font-weight:500}
+#lp .faq details[open] summary:after{content:"–"}
+#lp .faq details p{color:#bdbab2;margin-top:10px;font-size:16px}
+#lp .garantia{display:flex;gap:26px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:28px 32px}
+#lp .selo{flex:none;width:104px;height:104px;border-radius:50%;background:radial-gradient(circle,#2a2207,#141416 70%);border:2px solid var(--y);display:grid;place-items:center;font-weight:900;font-size:40px;color:var(--y);line-height:.85;text-align:center;letter-spacing:-.04em}
+#lp .selo small{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;color:#fff}
+#lp .garantia b{font-size:20px;font-weight:900;letter-spacing:-.02em}
+#lp .garantia p{color:#bdbab2;margin-top:4px}
 #lp .passos{counter-reset:p;display:grid;gap:12px;margin-top:8px}
-#lp .passo{counter-increment:p;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px 18px 70px;position:relative}
-#lp .passo:before{content:counter(p);position:absolute;left:20px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--navy);font-weight:800;display:grid;place-items:center}
-#lp .passo b{display:block;margin-bottom:2px}
-#lp .passo p{color:#c9d2e6;font-size:15.5px}
-#lp .faixa{background:var(--y);color:var(--navy);text-align:center;font-weight:800;padding:12px 16px;font-size:15px}
+#lp .passo{counter-increment:p;background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:22px 24px 22px 82px;position:relative}
+#lp .passo:before{content:counter(p);position:absolute;left:24px;top:20px;width:40px;height:40px;border-radius:50%;background:var(--y);color:#0a0a0b;font-weight:900;font-size:19px;display:grid;place-items:center}
+#lp .passo b{display:block;font-size:18px;margin-bottom:3px}
+#lp .passo p{color:#bdbab2;font-size:16px}
+#lp .caixa{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:24px;margin-top:30px}
+#lp .caixa b{display:block;font-size:18px;margin-bottom:4px}
+#lp .caixa p{color:#bdbab2}
+#lp .faixa{background:var(--y);color:#0a0a0b;text-align:center;font-weight:800;padding:13px 16px;font-size:15.5px}
 #lp .nao{display:inline-block;margin-top:18px;color:var(--mut);font-size:15px}
-#lp footer{padding:30px 0 60px;color:#8796b8;font-size:13px;border-top:1px solid var(--line)}
-@media (max-width:860px){#lp .hero .grid,#lp .oferta,#lp .autor{grid-template-columns:1fr}#lp .cards,#lp .cards.c2,#lp .partes,#lp .partes.p3{grid-template-columns:1fr}#lp .prova{grid-template-columns:1fr 1fr}#lp .capa{max-width:250px;order:-1}#lp .hero{padding-top:34px}#lp .autor img{max-width:280px}#lp .lista{columns:1}#lp .btn{display:block}#lp .preco .por{font-size:64px}#lp .oferta{padding:26px}}
+#lp footer{padding:34px 0 70px;color:#7f7c75;font-size:13.5px;border-top:1px solid var(--line);background:var(--bg)}
+#lp footer .linha{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+#lp footer .quem b{color:#fff}
+#lp footer .seguir{border:1px solid #3a3a40;border-radius:999px;padding:12px 20px;font-weight:800;color:#fff;text-decoration:none;font-size:15px}
+@media (max-width:900px){
+ #lp .hero .grid,#lp .oferta,#lp .autor{grid-template-columns:1fr}
+ #lp .hero .grid{padding-top:30px;gap:0}
+ #lp .hero .txt{padding-bottom:10px}
+ #lp .foto{min-height:0;max-width:440px;width:100%;margin:0 auto}
+ #lp .foto .pessoa{max-width:360px}
+ #lp .foto .b3d{width:34%;left:0;bottom:24px}
+ #lp .cards,#lp .partes,#lp .partes.p3,#lp .livros{grid-template-columns:1fr}
+ #lp .prova{grid-template-columns:1fr 1fr}
+ #lp .prova div{border-left:0;padding-left:0}
+ #lp .lista{columns:1}
+ #lp .btn{display:flex;width:100%}
+ #lp .oferta{padding:30px 22px}
+ #lp .oferta .b3d{max-width:170px;order:-1}
+ #lp .preco .por{font-size:70px}
+ #lp section{padding:64px 0}
+ #lp .seg{display:none}
+ #lp .pill{font-size:12px;padding:8px 13px}
+ #lp .garantia{flex-direction:column;align-items:flex-start;padding:24px}
+ #lp .retrato{max-width:420px}
+}
 </style>
 </head>
 <body>
 <div id="lp">
-<header class="hero"><div class="wrap grid">
-  <div><div class="eyebrow">Eleições municipais de 2028 · vereador e prefeito</div><h1>Do Zero <em>à Urna</em></h1><p class="lead">O manual completo de marketing político para quem quer disputar a eleição na própria cidade. O que fazer, o que nunca fazer e quando fazer, da decisão de concorrer até o dia da eleição.</p>
-  <a class="btn" href="#oferta">Quero o manual por R$ 37</a><div class="mini">Mais de 230 páginas em PDF · acesso na hora · 7 dias de garantia</div></div>
-  <img class="capa" src="img/capa_dozero.jpg" alt="Capa: Do Zero à Urna">
-</div></header><section><div class="wrap"><div class="eyebrow">O problema</div><h2>A maioria perde a eleição antes da campanha começar</h2><div class="cards"><div class="card"><b>Partido errado</b><p>Na eleição de vereador, quem tem mais voto nem sempre leva. Se a chapa não faz a conta, você pode ter 1.500 votos e ficar de fora, enquanto outro entra com 700.</p></div><div class="card"><b>Começar tarde</b><p>A campanha oficial dura 46 dias. Quem deixa para aparecer em agosto paga caro para a cidade descobrir que existe.</p></div><div class="card"><b>Medo da lei</b><p>Pode dizer que é pré-candidato? Pode impulsionar? O que derruba uma candidatura? Ninguém explica, e o erro custa o mandato.</p></div></div></div></section><section><div class="wrap"><div class="eyebrow">O que tem dentro</div><h2>20 capítulos para estudar, aplicar e não se arrepender</h2><div class="partes p3"><div class="parte"><div class="n">PARTE 1</div><h3>Antes de decidir</h3><ul><li>Você deve ser candidato? Autodiagnóstico</li><li>A conta dos votos: quociente e sobras</li><li>Como escolher o partido certo</li></ul></div><div class="parte"><div class="n">PARTE 2</div><h3>Fundamentos</h3><ul><li>Os conceitos de marketing político</li><li>Diagnóstico da cidade com dados grátis</li><li>Posicionamento e mensagem</li></ul></div><div class="parte"><div class="n">PARTE 3</div><h3>Pré-campanha</h3><ul><li>Quando e como lançar a pré-candidatura</li><li>O plano de 20 meses, fase a fase</li><li>Base, lideranças, redes e vídeo</li></ul></div><div class="parte"><div class="n">PARTE 4</div><h3>Campanha</h3><ul><li>Estrutura e equipe</li><li>Os 46 dias, semana a semana, até o dia D</li><li>Dinheiro, prestação de contas e crises</li></ul></div><div class="parte"><div class="n">PARTE 5</div><h3>A lei e os erros</h3><ul><li>O que pode e o que não pode, com a lei citada</li><li>Os 30 erros que mais custam eleição</li></ul></div><div class="parte"><div class="n">PARTE 6 + FERRAMENTAS</div><h3>Casos e depois</h3><ul><li>Técnicas de quem venceu e de quem perdeu</li><li>Biblioteca: livros, cursos e cartilhas grátis</li><li>Kit de IA, checklist de 64 tarefas e planner</li></ul></div></div></div></section><section><div class="wrap autor">
-  <img src="img/gabriel_cadeira.jpg" alt="Gabriel Campos">
-  <div><div class="eyebrow">Quem escreveu</div><h2>Eu já perdi uma eleição por 5 votos</h2><p>Eu sou o Gabriel Campos. Fui candidato a vereador e fiquei de fora por 5 votos. Depois disso trabalhei em mais de 16 campanhas, de prefeito, de vereador e de deputado estadual e federal. Ganhamos e perdemos, e tiramos aprendizado das duas coisas.</p><p>Hoje eu tenho a MOVA Marketing, que atende prefeituras e dá consultoria para prefeitos, deputados e vereadores. Somando as minhas redes, são mais de 130 mil seguidores.</p><p>Este manual junta esse aprendizado com os melhores autores de marketing político, os casos de quem venceu e a lei eleitoral sem juridiquês.</p>
+<header class="hero"><div class="wrap topo"><a class="quem" href="https://www.instagram.com/gabriel.analisando/"><img src="img/gabriel_avatar.jpg" alt="Gabriel Campos"><div><b>Gabriel Campos</b><span>@gabriel.analisando · MOVA Marketing</span></div></a><div class="seg"><b>130 mil+</b> seguidores</div></div><div class="wrap grid">
+  <div class="txt"><span class="pill">Eleições municipais de 2028 · vereador e prefeito</span><h1>Do Zero<br><em>à Urna</em></h1><p class="lead">O manual completo de marketing político para quem quer disputar a eleição na própria cidade. O que fazer, o que nunca fazer e quando fazer, da decisão de concorrer até o dia da eleição.</p>
+  <a class="btn" href="#oferta">Quero o manual por R$&nbsp;37</a><div class="mini">Mais de 230 páginas em PDF · acesso na hora · 7 dias de garantia</div></div>
+  <div class="foto"><img class="pessoa" src="img/gabriel_frente_recorte.webp" alt="Gabriel Campos"><div class="b3d"><img src="img/capa_dozero.jpg" alt="Capa: Do Zero à Urna"></div></div>
+</div></header><div class="tick" aria-hidden="true"><div><span>Acesso na hora</span><span><i>◆</i></span><span>7 dias de garantia</span><span><i>◆</i></span><span>Eleições 2028</span><span><i>◆</i></span><span>PDF para ler no celular</span><span><i>◆</i></span><span>Pagamento seguro pela Hotmart</span><span><i>◆</i></span><span>Sem promessa de voto, com método</span><span><i>◆</i></span><span>Acesso na hora</span><span><i>◆</i></span><span>7 dias de garantia</span><span><i>◆</i></span><span>Eleições 2028</span><span><i>◆</i></span><span>PDF para ler no celular</span><span><i>◆</i></span><span>Pagamento seguro pela Hotmart</span><span><i>◆</i></span><span>Sem promessa de voto, com método</span><span><i>◆</i></span></div></div><section class="escura"><div class="wrap"><div class="eyebrow">O problema</div><h2>A maioria perde a eleição antes da campanha começar</h2><div class="cards"><div class="card"><div class="num">01</div><b>Partido errado</b><p>Na eleição de vereador, quem tem mais voto nem sempre leva. Se a chapa não faz a conta, você pode ter 1.500 votos e ficar de fora, enquanto outro entra com 700.</p></div><div class="card"><div class="num">02</div><b>Começar tarde</b><p>A campanha oficial dura 46 dias. Quem deixa para aparecer em agosto paga caro para a cidade descobrir que existe.</p></div><div class="card"><div class="num">03</div><b>Medo da lei</b><p>Pode dizer que é pré-candidato? Pode impulsionar? O que derruba uma candidatura? Ninguém explica, e o erro custa o mandato.</p></div></div></div></section><section class="claro"><div class="wrap"><div class="eyebrow">O que tem dentro</div><h2>20 capítulos para estudar, aplicar e não se arrepender</h2><div class="partes p3"><div class="parte"><div class="n">PARTE 1</div><h3>Antes de decidir</h3><ul><li>Você deve ser candidato? Autodiagnóstico</li><li>A conta dos votos: quociente e sobras</li><li>Como escolher o partido certo</li></ul></div><div class="parte"><div class="n">PARTE 2</div><h3>Fundamentos</h3><ul><li>Os conceitos de marketing político</li><li>Diagnóstico da cidade com dados grátis</li><li>Posicionamento e mensagem</li></ul></div><div class="parte"><div class="n">PARTE 3</div><h3>Pré-campanha</h3><ul><li>Quando e como lançar a pré-candidatura</li><li>O plano de 20 meses, fase a fase</li><li>Base, lideranças, redes e vídeo</li></ul></div><div class="parte"><div class="n">PARTE 4</div><h3>Campanha</h3><ul><li>Estrutura e equipe</li><li>Os 46 dias, semana a semana, até o dia D</li><li>Dinheiro, prestação de contas e crises</li></ul></div><div class="parte"><div class="n">PARTE 5</div><h3>A lei e os erros</h3><ul><li>O que pode e o que não pode, com a lei citada</li><li>Os 30 erros que mais custam eleição</li></ul></div><div class="parte"><div class="n">PARTE 6 + FERRAMENTAS</div><h3>Casos e depois</h3><ul><li>Técnicas de quem venceu e de quem perdeu</li><li>Biblioteca: livros, cursos e cartilhas grátis</li><li>Kit de IA, checklist de 64 tarefas e planner</li></ul></div></div></div></section><section class="funda"><div class="wrap"><div class="autor">
+  <div class="retrato"><img src="img/gabriel_cadeira_recorte.webp" alt="Gabriel Campos"><div class="tag"><b>Gabriel Campos</b>16+ campanhas · MOVA Marketing</div></div>
+  <div><div class="eyebrow">Quem escreveu</div><h2>Eu já perdi uma eleição <em>por 5 votos</em></h2><p>Eu sou o Gabriel Campos. Fui candidato a vereador e fiquei de fora por 5 votos. Depois disso trabalhei em mais de 16 campanhas, de prefeito, de vereador e de deputado estadual e federal. Ganhamos e perdemos, e tiramos aprendizado das duas coisas.</p><p>Hoje eu tenho a MOVA Marketing, que atende prefeituras e dá consultoria para prefeitos, deputados e vereadores. Somando as minhas redes, são mais de 130 mil seguidores.</p><p>Este manual junta esse aprendizado com os melhores autores de marketing político, os casos de quem venceu e a lei eleitoral sem juridiquês.</p>
   <div class="quote">"Não existe marqueteiro no mundo que salve candidato ruim. Mas existe muito candidato bom que perde por falta de método."</div></div>
-</div><div class="wrap"><div class="prova"><div><b>16+</b><span>campanhas de prefeito, vereador e deputado</span></div><div><b>130 mil+</b><span>seguidores nas redes</span></div><div><b>3 anos</b><span>no marketing político</span></div><div><b>230+</b><span>páginas de livro</span></div></div></div></section><section id="oferta"><div class="wrap"><div class="oferta">
-  <div><div class="eyebrow">Acesso na hora</div><h2 style="margin-bottom:10px">Do Zero à Urna</h2><p style="color:#d7def0">O manual completo em PDF, para ler no celular ou imprimir os exercícios. Na página de pagamento, você também pode levar as <b>120 Ideias de Vídeo para Político</b> por mais R$ 17.</p>
-  <a class="btn" href="https://pay.hotmart.com/C108961033Q">Quero o meu manual agora</a><div class="mini">Cartão, Pix ou boleto · PDF · garantia de 7 dias</div></div>
-  <div class="preco"><div class="de">por apenas</div><div class="por">R$ 37</div></div>
-</div></div></section><section><div class="wrap"><div class="eyebrow">Um livro para cada momento</div><h2>Qual é o seu lado em 2028?</h2><div class="livros"><a class="livro" href="situacao.html"><img src="img/capa_situacao_mini.jpg" alt="Capa: Manual da Situação"><div><b>Manual da Situação</b><span>Para quem governa: o prefeito na reeleição, o candidato que ele apoia e o vereador da base.</span><i>R$ 37 · ver o livro</i></div></a><a class="livro" href="oposicao.html"><img src="img/capa_oposicao_mini.jpg" alt="Capa: Manual da Oposição"><div><b>Manual da Oposição</b><span>Para quem enfrenta quem está no poder: fiscalizar com documento e criticar sem ser processado.</span><i>R$ 37 · ver o livro</i></div></a><a class="livro" href="perdi.html"><img src="img/capa_perdi_mini.jpg" alt="Capa: Perdi a Eleição. E Agora?"><div><b>Perdi a Eleição. E Agora?</b><span>Para quem perdeu e quer voltar: fechar as contas, ler a derrota e o plano da volta, ano a ano.</span><i>R$ 37 · ver o livro</i></div></a><a class="livro" href="mandato.html"><img src="img/capa_mandato_mini.jpg" alt="Capa: Mandato que Aparece"><div><b>Mandato que Aparece</b><span>Para quem tem mandato: comunicar o trabalho, prestar contas e chegar a 2028 sem promoção pessoal.</span><i>R$ 37 · ver o livro</i></div></a><a class="livro" href="ideias.html"><img src="img/capa_ideias_mini.jpg" alt="Capa: 120 Ideias de Vídeo para Político"><div><b>120 Ideias de Vídeo para Político</b><span>120 ideias em 10 temas, cada uma com o gancho, o formato e o documento que prova.</span><i>R$ 17 · ver o livro</i></div></a></div></div></section><section><div class="wrap"><div class="garantia"><div class="selo">7<small>DIAS</small></div><div><b>Garantia de 7 dias.</b> Leia, faça os exercícios e, se achar que não valeu, peça o reembolso pela própria Hotmart dentro de 7 dias. Sem pergunta.</div></div></div></section><section class="faq"><div class="wrap"><div class="eyebrow">Dúvidas</div><h2>Perguntas frequentes</h2><details><summary>Serve para cidade pequena?</summary><p>Serve principalmente para ela. Os exemplos são de bairro, de distrito e de zona rural, e o manual ensina a usar os dados grátis do TSE da sua própria cidade.</p></details><details><summary>Ainda não sei se vou ser candidato. Vale a pena?</summary><p>Vale mais ainda. O Capítulo 1 é um autodiagnóstico para decidir com os olhos abertos: custos, família, dinheiro, emprego e quem precisa sair do cargo antes.</p></details><details><summary>Como eu recebo?</summary><p>Logo depois do pagamento aprovado, o acesso chega no seu e-mail pela Hotmart. É um PDF para ler no celular, no computador ou imprimir. Pelo Pix, cai na hora; pelo boleto, em até 3 dias úteis.</p></details><details><summary>O livro promete que eu vou ganhar a eleição?</summary><p>Não. Ninguém pode prometer isso. O livro ensina método, organização e o que evitar, para você não perder por um erro que estava ao seu alcance.</p></details><details><summary>Serve para qualquer partido?</summary><p>Serve. O livro ensina técnica e método, não ideologia.</p></details><details><summary>E a lei eleitoral?</summary><p>As regras estão explicadas em linguagem simples, com a lei citada. O livro não substitui o advogado do seu partido, e as regras de 2028 saem até março de 2028.</p></details><details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso pela própria Hotmart, sem precisar explicar o motivo.</p></details></div></section><footer><div class="wrap">Gabriel Campos · MOVA Marketing · <a href="https://www.instagram.com/gabriel.analisando/">@gabriel.analisando</a><br>Este livro não é consultoria jurídica e não garante resultado eleitoral. Pagamento processado pela Hotmart.</div></footer>
+</div></div><div class="wrap"><div class="prova"><div><b>16<i>+</i></b><span>campanhas de prefeito, vereador e deputado</span></div><div><b>130<i> mil</i></b><span>seguidores nas redes</span></div><div><b>3<i> anos</i></b><span>no marketing político</span></div><div><b>230+</b><span>páginas de livro</span></div></div></div></section><section class="escura" id="oferta"><div class="wrap"><div class="oferta">
+  <div><div class="eyebrow">Acesso na hora, no seu e-mail</div><h2 style="margin-bottom:14px">Do Zero <em>à Urna</em></h2><p style="color:#cfccc4">O manual completo em PDF, para ler no celular ou imprimir os exercícios. Na página de pagamento, você também pode levar as <b>120 Ideias de Vídeo para Político</b> por mais R$&nbsp;17.</p>
+  <div class="preco"><div class="por"><small>R$</small>37</div><div class="de">à vista ou parcelado no cartão<br>Pix e boleto também</div></div>
+  <a class="btn" href="https://pay.hotmart.com/C108961033Q">Quero o meu manual agora</a>
+  <div class="ok"><span>PDF, 241 páginas</span><span>7 dias de garantia</span><span>Pagamento seguro pela Hotmart</span></div></div>
+  <div class="b3d"><img src="img/capa_dozero.jpg" alt="Capa: Do Zero à Urna"></div>
+</div></div></section><section class="claro"><div class="wrap"><div class="eyebrow">Escolha pelo seu momento</div><h2>O livro certo para <em>onde você está.</em></h2><div class="livros"><a class="livro" href="situacao.html"><div class="cv"><div class="b3d"><img src="img/capa_situacao.jpg" alt="Capa: Manual da Situação"></div></div><span class="t">Quem governa</span><b>Manual da <em>Situação</em></b><span>Para quem governa: o prefeito na reeleição, o candidato que ele apoia e o vereador da base.</span><small>E-book em PDF, 63 páginas</small><div class="pr"><strong><small>R$</small>37</strong><i>Ver o livro</i></div></a><a class="livro" href="oposicao.html"><div class="cv"><div class="b3d"><img src="img/capa_oposicao.jpg" alt="Capa: Manual da Oposição"></div></div><span class="t">Oposição</span><b>Manual da <em>Oposição</em></b><span>Para quem enfrenta quem está no poder: fiscalizar com documento e criticar sem ser processado.</span><small>E-book em PDF, 64 páginas + modelos</small><div class="pr"><strong><small>R$</small>37</strong><i>Ver o livro</i></div></a><a class="livro" href="perdi.html"><div class="cv"><div class="b3d"><img src="img/capa_perdi.jpg" alt="Capa: Perdi a Eleição. E Agora?"></div></div><span class="t">Quem perdeu</span><b>Perdi a eleição. <em>E agora?</em></b><span>Para quem perdeu e quer voltar: fechar as contas, ler a derrota e o plano da volta, ano a ano.</span><small>E-book em PDF, 64 páginas</small><div class="pr"><strong><small>R$</small>37</strong><i>Ver o livro</i></div></a><a class="livro" href="mandato.html"><div class="cv"><div class="b3d"><img src="img/capa_mandato.jpg" alt="Capa: Mandato que Aparece"></div></div><span class="t">Com mandato</span><b>Mandato que <em>Aparece</em></b><span>Para quem tem mandato: comunicar o trabalho, prestar contas e chegar a 2028 sem promoção pessoal.</span><small>E-book em PDF, 61 páginas</small><div class="pr"><strong><small>R$</small>37</strong><i>Ver o livro</i></div></a><a class="livro" href="ideias.html"><div class="cv"><div class="b3d"><img src="img/capa_ideias.jpg" alt="Capa: 120 Ideias de Vídeo para Político"></div></div><span class="t">Vídeo</span><b>120 Ideias de <em>Vídeo</em></b><span>120 ideias em 10 temas, cada uma com o gancho, o formato e o documento que prova.</span><small>E-book em PDF, 120 ideias com gancho pronto</small><div class="pr"><strong><small>R$</small>17</strong><i>Ver o livro</i></div></a><a class="livro quemsou" href="https://www.instagram.com/gabriel.analisando/"><img class="av" src="img/gabriel_avatar.jpg" alt="Gabriel Campos"><b>Quem é o <em>Gabriel</em></b><span>Perdeu uma eleição de vereador por 5 votos. Depois disso, trabalhou em mais de 16 campanhas de prefeito, vereador e deputado. Hoje tem a MOVA Marketing.</span><div class="pr"><strong>130 mil<small>seguidores nas redes</small></strong></div></a></div></div></section><section class="escura" style="padding-bottom:0"><div class="wrap"><div class="garantia"><div class="selo">7<small>DIAS</small></div><div><b>Garantia incondicional de 7 dias.</b><p>Leia, faça os exercícios e, se achar que não valeu, peça o reembolso pela própria Hotmart dentro de 7 dias. Sem pergunta.</p></div></div></div></section><section class="escura faq"><div class="wrap" style="max-width:860px"><div class="eyebrow">Dúvidas</div><h2>Perguntas <em>frequentes</em></h2><details><summary>Serve para cidade pequena?</summary><p>Serve principalmente para ela. Os exemplos são de bairro, de distrito e de zona rural, e o manual ensina a usar os dados grátis do TSE da sua própria cidade.</p></details><details><summary>Ainda não sei se vou ser candidato. Vale a pena?</summary><p>Vale mais ainda. O Capítulo 1 é um autodiagnóstico para decidir com os olhos abertos: custos, família, dinheiro, emprego e quem precisa sair do cargo antes.</p></details><details><summary>Como eu recebo?</summary><p>Logo depois do pagamento aprovado, o acesso chega no seu e-mail pela Hotmart. É um PDF para ler no celular, no computador ou imprimir. Pelo Pix, cai na hora; pelo boleto, em até 3 dias úteis.</p></details><details><summary>O livro promete que eu vou ganhar a eleição?</summary><p>Não. Ninguém pode prometer isso. O livro ensina método, organização e o que evitar, para você não perder por um erro que estava ao seu alcance.</p></details><details><summary>Serve para qualquer partido?</summary><p>Serve. O livro ensina técnica e método, não ideologia.</p></details><details><summary>E a lei eleitoral?</summary><p>As regras estão explicadas em linguagem simples, com a lei citada. O livro não substitui o advogado do seu partido, e as regras de 2028 saem até março de 2028.</p></details><details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso pela própria Hotmart, sem precisar explicar o motivo.</p></details></div></section><footer><div class="wrap"><div class="linha"><a class="quem" href="https://www.instagram.com/gabriel.analisando/"><img src="img/gabriel_avatar.jpg" alt="Gabriel Campos"><div><b>Gabriel Campos</b><span>@gabriel.analisando · MOVA Marketing</span></div></a><a class="seguir" href="https://www.instagram.com/gabriel.analisando/">Seguir no Instagram</a></div>Este livro não é consultoria jurídica e não garante resultado eleitoral. Pagamento processado pela Hotmart.</div></footer>
 </div>
 </body>
 </html>
