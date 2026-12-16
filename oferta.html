@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Antes de sair, um complemento para o seu livro</title>
+<title>Antes de sair: os outros 4 manuais</title>
 <meta name="description" content="Oferta especial depois da compra.">
-<meta property="og:type" content="website"><meta property="og:title" content="Antes de sair, um complemento para o seu livro"><meta property="og:description" content="Oferta especial depois da compra."><meta property="og:url" content="https://gabrielsenairondon-create.github.io/do-zero-a-urna/oferta.html"><meta property="og:image" content="https://gabrielsenairondon-create.github.io/do-zero-a-urna/img/og_dozero.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0a0a0b"><link rel="icon" href="img/gabriel_avatar.jpg">
+<meta property="og:type" content="website"><meta property="og:title" content="Antes de sair: os outros 4 manuais"><meta property="og:description" content="Oferta especial depois da compra."><meta property="og:url" content="https://gabrielsenairondon-create.github.io/do-zero-a-urna/oferta.html"><meta property="og:image" content="https://gabrielsenairondon-create.github.io/do-zero-a-urna/img/og_dozero.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0a0a0b"><link rel="icon" href="img/gabriel_avatar.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>body{margin:0;background:#0a0a0b}
 #lp,#lp *{box-sizing:border-box;margin:0;padding:0}
@@ -112,6 +112,34 @@
 #lp .ok{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font-size:14.5px;color:#cfccc4}
 #lp .ok span{display:inline-flex;align-items:center;gap:7px}
 #lp .ok span:before{content:"";flex:none;width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%23ffc21a'/%3E%3Cpath d='M5.6 10.4l3 3 5.8-6.4' fill='none' stroke='%23121214' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+/* 15/12: escolha entre o livro e o pacote */
+#lp .planos{display:grid;grid-template-columns:.86fr 1.14fr;gap:18px;align-items:stretch;margin-top:8px}
+#lp .plano{background:var(--bg3);border:1px solid #34343a;border-radius:28px;padding:34px;display:flex;flex-direction:column}
+#lp .plano.tudo{border:2px solid var(--y);background:radial-gradient(ellipse 70% 60% at 70% 18%,rgba(255,170,20,.2),transparent 70%),var(--bg3)}
+#lp .plano .selo2{align-self:flex-start;font-weight:800;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:8px 14px;background:#2a2a2e;color:#d8d6cf}
+#lp .plano.tudo .selo2{background:var(--y);color:#0a0a0b}
+#lp .plano h3{font-size:30px;margin:16px 0 10px}
+#lp .plano h3 em{font-size:1.08em}
+#lp .plano p{color:#cfccc4;font-size:16px}
+#lp .plano ul{list-style:none;margin:16px 0 4px}
+#lp .plano li{position:relative;padding:5px 0 5px 27px;font-size:15.5px;color:#e2dfd7}
+#lp .plano li:before{content:"";position:absolute;left:0;top:9px;width:17px;height:17px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%23ffc21a'/%3E%3Cpath d='M5.6 10.4l3 3 5.8-6.4' fill='none' stroke='%23121214' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+#lp .plano .fim{margin-top:auto;padding-top:20px}
+#lp .plano .soma{font-size:15px;color:var(--mut)}
+#lp .plano .soma b{color:var(--y);font-weight:800}
+#lp .plano .preco{margin-top:8px}
+#lp .plano .preco .por{font-size:68px}
+#lp .plano .preco .de{font-size:14px;padding-bottom:5px}
+#lp .plano .btn{width:100%;margin-top:18px}
+#lp .plano .btn.leve{background:transparent;color:#fff;border:2px solid #55555c;box-shadow:none}
+#lp .plano .btn.leve:after{filter:invert(1)}
+#lp .plano .capa1{display:flex;justify-content:center;padding:22px 0 4px}
+#lp .plano .capa1 .b3d{width:150px}
+#lp .leque{display:flex;justify-content:center;align-items:flex-end;padding:24px 0 10px}
+#lp .leque .b3d{width:18.5%;max-width:104px;margin:0 -6px;box-shadow:4px 4px 0 -1px #e8e2d4,5px 5px 0 0 #bdb5a3,14px 20px 30px rgba(0,0,0,.6)}
+#lp .leque .b3d:first-child{width:25%;max-width:142px;z-index:3;margin-right:4px}
+#lp .leque .b3d{flex:none}
+#lp .juntos{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;margin-top:22px;font-size:14.5px;color:#cfccc4}
 /* outros livros */
 #lp .livros{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 #lp .livro{background:#fff;border:1px solid var(--papel2);border-radius:26px;padding:26px;display:flex;flex-direction:column;text-decoration:none;color:var(--tinta);box-shadow:0 16px 40px rgba(40,30,10,.07);transition:transform .2s,box-shadow .2s}
@@ -210,6 +238,10 @@
  #lp .prova b{font-size:42px}
  #lp .lista{columns:1}
  #lp .btn{display:flex;width:100%}
+ #lp .planos{grid-template-columns:1fr}
+ #lp .plano{padding:26px 22px;border-radius:24px}
+ #lp .plano h3{font-size:27px}
+ #lp .plano .preco .por{font-size:62px}
  #lp .oferta{padding:30px 22px}
  #lp .oferta .b3d{max-width:170px;order:-1}
  #lp .preco .por{font-size:70px}
@@ -257,15 +289,16 @@
 </head>
 <body>
 <div id="lp">
-<div class="faixa">✔ O seu pagamento foi aprovado. O manual já está a caminho do seu e-mail.</div><header class="hero"><div class="wrap grid">
-  <div class="txt"><div class="eyebrow">Antes de sair, um complemento</div><h1 style="font-size:clamp(38px,5.2vw,64px)">Você já tem mandato, <em>ou trabalha com quem tem?</em></h1>
-  <p class="lead">Leve também o <b>Mandato que Aparece</b>: como comunicar o mandato toda semana, prestar contas e chegar à reeleição sem promoção pessoal e sem cair nas proibições de 2028.</p>
+<div class="faixa">✔ Compra registrada. O manual chega no seu e&#8209;mail assim que o pagamento cair.</div><header class="hero"><div class="wrap grid">
+  <div class="txt"><div class="eyebrow">Só nesta página</div><h1 style="font-size:clamp(38px,5.2vw,64px)">Leve os outros 4 manuais <em>por R$&nbsp;57</em></h1>
+  <p class="lead">O Do Zero à Urna te leva até a eleição. Estes quatro são para as situações que aparecem no caminho:</p>
   <ul class="lista" style="columns:1;margin-top:18px">
-   <li>A linha entre divulgar o mandato e se promover, com casos reais de punição</li>
-   <li>A linha editorial do mandato e roteiros de vídeo prontos</li>
-   <li>A rotina do gabinete pequeno, com o modelo de relatório mensal</li>
-   <li>O ciclo de 4 anos até 2028, com as datas</li></ul>
-  <div style="margin-top:22px"><div class="preco"><div class="por"><small>R$</small>37</div><div class="de">60 páginas em PDF<br>No cartão, 1 clique sem digitar de novo</div></div></div>
+   <li><b>Manual da Situação:</b> se você vai com o apoio de quem governa</li>
+   <li><b>Manual da Oposição:</b> se você vai enfrentar quem está no poder</li>
+   <li><b>Mandato que Aparece:</b> para o dia em que você tiver um mandato</li>
+   <li><b>Perdi a Eleição. E Agora?:</b> se você já disputou, perdeu e quer voltar</li></ul>
+  <div style="margin-top:22px"><div class="plano" style="background:none;border:0;padding:0"><div class="soma">Separados, os 4 custam R$&nbsp;148. <b>Você economiza R$&nbsp;91.</b></div></div>
+  <div class="preco" style="margin-top:8px"><div class="por"><small>R$</small>57</div><div class="de">4 livros em PDF<br>Acesso no mesmo e-mail</div></div></div>
   <!-- HOTMART - Sales Funnel Widget: a Hotmart chega aqui com os dados da compra na URL e mostra o botão de 1 clique -->
   <div id="hotmart-sales-funnel" style="margin-top:20px;min-height:10px"></div>
   <script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
@@ -274,12 +307,12 @@
   else{document.getElementById('hotmart-sales-funnel').remove()}
   </script>
   <!-- Reserva: só aparece se a página for aberta fora do funil -->
-  <div id="botoes-reserva" hidden><a class="btn" href="https://pay.hotmart.com/L108961211I">Quero o Mandato que Aparece por R$&nbsp;37</a></div>
+  <div id="botoes-reserva" hidden><a class="btn" href="https://pay.hotmart.com/V108990984E">Quero os 4 manuais por R$&nbsp;57</a></div>
   <script>if(location.search.length<=1)document.getElementById('botoes-reserva').hidden=false</script>
-  <a class="nao" id="nao-reserva" href="obrigado.html" style="display:block">Não, obrigado. Quero só o manual que comprei.</a>
+  <a class="nao" id="nao-reserva" href="obrigado.html" style="display:block">Não, obrigado. Quero só o que comprei.</a>
   <script>if(location.search.length>1)document.getElementById('nao-reserva').remove()</script>
   </div>
-  <div class="foto" style="min-height:0;align-self:center"><div class="b3d" style="position:relative;left:0;bottom:0;width:62%;max-width:300px"><img src="img/capa_mandato.jpg" alt="Capa: Mandato que Aparece"></div></div>
+  <div class="foto" style="min-height:0;align-self:center;display:grid;grid-template-columns:1fr 1fr;gap:30px 34px;padding:24px 20px 40px 0"><div class="b3d" style="position:relative;left:0;bottom:0;width:100%;max-width:190px"><img src="img/capa_situacao.jpg" alt="Capa: Manual da Situação"></div><div class="b3d" style="position:relative;left:0;bottom:0;width:100%;max-width:190px"><img src="img/capa_oposicao.jpg" alt="Capa: Manual da Oposição"></div><div class="b3d" style="position:relative;left:0;bottom:0;width:100%;max-width:190px"><img src="img/capa_perdi.jpg" alt="Capa: Perdi a Eleição. E Agora?"></div><div class="b3d" style="position:relative;left:0;bottom:0;width:100%;max-width:190px"><img src="img/capa_mandato.jpg" alt="Capa: Mandato que Aparece"></div></div>
 </div></header><section class="escura"><div class="wrap"><div class="garantia"><div class="selo">7<small>DIAS</small></div><div><b>Garantia incondicional de 7 dias.</b><p>Leia, faça os exercícios e, se achar que não valeu, peça o reembolso pela própria Hotmart dentro de 7 dias. Sem pergunta.</p></div></div></div></section><footer><div class="wrap"><div class="linha"><a class="quem" href="https://www.instagram.com/gabriel.analisando/"><img src="img/gabriel_avatar.jpg" alt="Gabriel Campos"><div><b>Gabriel Campos</b><span>@gabriel.analisando · MOVA Marketing</span></div></a><a class="seguir" href="https://www.instagram.com/gabriel.analisando/">Seguir no Instagram</a></div>Os livros não são consultoria jurídica e não garantem resultado eleitoral. Pagamento processado pela Hotmart.</div></footer>
 </div>
 </body>
